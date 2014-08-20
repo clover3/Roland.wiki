@@ -7,6 +7,8 @@ Welcome to the Roland wiki!
 * [[org-mode]]
 
 
+[[Hacking]]
+
 [[블로그 만들기]] 
 
 
