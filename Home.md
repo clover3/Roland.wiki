@@ -8,6 +8,6 @@ Welcome to the Roland wiki!
 
 
 [[블로그 만들기]] 
-*
+
 
 [[문서 목록]]
