@@ -1,3 +1,3 @@
 * [[Academic/분야]]
-* [[Academic/도구]]
+* [[IT/도구]]
 * [[Hacking]]
