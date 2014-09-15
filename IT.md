@@ -1,6 +1,3 @@
 * [[Academic/분야]]
 * [[Academic/도구]]
-* [[Emacs]]
-* [[Dexpot]]
-* [[org-mode]]
 * [[Hacking]]
