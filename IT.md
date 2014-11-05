@@ -1,4 +1,5 @@
 * [[Academic/분야]]
 * [[IT/도구]]
+* [[IT 기기]]
 * [[Hacking]]
 * [[Windows 10]]
