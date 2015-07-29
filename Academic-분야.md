@@ -1,1 +1,4 @@
-[[DB for Graph]]
+* [[DB for Graph]]
+* [[Collaborative Filtering]]
+* [[Matrix Factorization]]
+* [[Tensor Analysis]]
