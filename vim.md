@@ -1,5 +1,14 @@
 * 상위 항목 : [[IT-도구]]
 
+# tab
+:tabedit {file}   edit specified file in a new tab
+:tabfind {file}   open a new tab with filename given, searching the 'path' to find it
+:tabclose         close current tab
+
+
+gt            go to next tab
+gT            go to previous tab
+{i}gt         go to tab in position i
 # Vim Plugins 
 
 * [[NERDTree]] : vim 에서 파일트리를 볼 수 있게 해 주는 툴
