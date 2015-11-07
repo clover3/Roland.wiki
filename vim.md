@@ -1,5 +1,8 @@
 * 상위 항목 : [[IT-도구]]
 
+# 내가 잘 몰랐던 명령어
+* :qa   Close all 
+
 # tab
 * :tabedit {file}   edit specified file in a new tab
 * :tabfind {file}   open a new tab with filename given, searching the 'path' to find it
