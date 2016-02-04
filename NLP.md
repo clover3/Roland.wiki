@@ -2,9 +2,9 @@
 
 ## 자연어처리의 주요 Topics
 
-### Named Entity Recognition
+* [[Named Entity Recognition]]
 
-### [[Semantic Role Labeling]] 
+* [[Semantic Role Labeling]] 
 
 
 # Current Interest
