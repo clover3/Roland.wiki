@@ -3,12 +3,18 @@
 ## Problems in NLP
 
 * [[Named Entity Recognition]]
-
 * [[Semantic Role Labeling]] 
+* [[Corpus Pattern Analysis]]
+
+## Current Interest
 
 
-# Current Interest
 
+## Conferences
 
+### ACL
 
+### SemEval
+
+* Semantic Evaluation Workshop
 
