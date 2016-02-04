@@ -1,6 +1,6 @@
 # Natural Language Processing / 자연어처리
 
-## 자연어처리의 주요 Topics
+## Problems in NLP
 
 * [[Named Entity Recognition]]
 
