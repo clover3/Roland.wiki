@@ -7,7 +7,7 @@ Clover3 이 관리하는 위키입니다
 * [[오사카 여행]]
 * [[메모장]]
 * [[NLP]]
-* [[Machine Leaning]]
+* [[Machine Learning]]
 
 # 프로젝트
 
