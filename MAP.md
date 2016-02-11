@@ -6,3 +6,12 @@
 
 ![](https://www.cs.utah.edu/~suyash/Dissertation_html/img172.gif)
 
+
+## 다른 설명
+
+어떤 파라미터 t 가 있다. 우리는 t 를 결정하고 싶다. 어떤 t 냐 하면..
+
+* p(t) : t 의 확률분포 : 각 t 가 전체 경우에서 차지하는 비율
+* 
+
+
