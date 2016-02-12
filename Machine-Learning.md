@@ -14,6 +14,9 @@
 ### Neural Network
 * What is [[Neural Network]]?
 * [[CNN]]
+* [[RNN]]
+* [[RBM]] : Restricted Boltzmann Machine
+
 
 ## Bayesian Statistics
 
