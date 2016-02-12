@@ -13,8 +13,8 @@
 
 ### Neural Network
 * What is [[Neural Network]]?
-* [[CNN]]
-* [[RNN]]
+* [[CNN]] : Convolutional Neural Network
+* [[RNN]] : Recurrent Neural Network
 * [[RBM]] : Restricted Boltzmann Machine
 
 
