@@ -11,7 +11,9 @@
 
 ## 기계학습의 주요 Technique
 
-[[Neural Network]]
+### Neural Network
+* What is [[Neural Network]]?
+* [[CNN]]
 
 ## Bayesian Statistics
 
