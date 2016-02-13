@@ -5,6 +5,7 @@
 * [[Named Entity Recognition]]
 * [[Semantic Role Labeling]] 
 * [[Corpus Pattern Analysis]]
+* [[Relation Extraction]]
 
 ## Current Interest
 
