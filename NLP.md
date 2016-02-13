@@ -6,6 +6,7 @@
 * [[Semantic Role Labeling]] 
 * [[Corpus Pattern Analysis]]
 * [[Relation Extraction]]
+* [[Sentence Compression]]
 
 ## Current Interest
 
