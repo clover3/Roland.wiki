@@ -1,5 +1,8 @@
 # Relation Extraction 
 
+Relation Extraction 이란 텍스트 문서에서 entity 와 그 관계를 추출하는 문제를 말한다. Entity 의 예로는 people, organizations, locations 등이 있을 수 있다. 관계의 예로는 person-affiliation / organization-location 등을 들 수 있다.
+
+
 # State-of-art에 대한 토막글
 
 1. [[Supervised]] 접근 중에서 가장 효과적인 건 Bunescu & Mooney, 2005a 의 dependency path kernel 접근이다.
