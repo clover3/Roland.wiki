@@ -8,6 +8,10 @@
 * [[Relation Extraction]]
 * [[Sentence Compression]]
 
+## Methods in NLP
+
+* [[Context-Free Grammars]]
+
 ## Current Interest
 
 ## DataSet
