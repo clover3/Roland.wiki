@@ -17,6 +17,10 @@
 * [[RNN]] : Recurrent Neural Network
 * [[RBM]] : Restricted Boltzmann Machine
 
+#### Neural Network 구현 라이브러리
+
+* Caffe
+* Keras
 
 ## Bayesian Statistics
 
