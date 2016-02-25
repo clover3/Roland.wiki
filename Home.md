@@ -4,10 +4,10 @@ Clover3 이 관리하는 위키입니다
 # 자주가는 링크
 
 * [[IT-도구]]
-* [[오사카 여행]]
 * [[메모장]]
 * [[NLP]]
 * [[Machine Learning]]
+* [[Statistics]]
 
 # 프로젝트
 
