@@ -20,7 +20,7 @@
 #### Neural Network 구현 라이브러리
 
 * Caffe
-* Keras
+* [[Keras]]
 
 ## Bayesian Statistics
 
