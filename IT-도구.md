@@ -6,6 +6,7 @@
 * [[ls]]
 * [[git]]
 * [[dd]]
+* [[virtualenv]]
 
 # 윈도우 도구
 * [[batch]]
