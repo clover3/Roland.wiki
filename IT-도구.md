@@ -6,7 +6,12 @@
 * [[ls]]
 * [[git]]
 * [[dd]]
+
+## Python
+
+* [[buildingpython]]
 * [[virtualenv]]
+
 
 # 윈도우 도구
 * [[batch]]
