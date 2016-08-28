@@ -8,6 +8,7 @@ Clover3 이 관리하는 위키입니다
 * [[NLP]]
 * [[Machine Learning]]
 * [[Statistics]]
+* [[Data Mining]]
 
 # 프로젝트
 
