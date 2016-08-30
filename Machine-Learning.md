@@ -16,6 +16,7 @@
 * [[CNN]] : Convolutional Neural Network
 * [[RNN]] : Recurrent Neural Network
 * [[RBM]] : Restricted Boltzmann Machine
+* [[LSTM]] : Long-short term memory
 
 #### Neural Network 구현 라이브러리
 
