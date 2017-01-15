@@ -12,6 +12,7 @@
 
 * [[Context-Free Grammars]]
 * [[Latent Dirichlet Allocation]]
+* [[Subcategorization Frame]]
 
 ## Current Interest
 
