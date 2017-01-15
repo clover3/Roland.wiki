@@ -34,4 +34,4 @@
 #### 파서 
 
 * Kaist SW Parser : http://semanticweb.kaist.ac.kr/home/index.php/KoreanParser
- * 자바가 죽는거 디버깅해야함.
+ * 윈도우 쉴에서는 뻗음.
