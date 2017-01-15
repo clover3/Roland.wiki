@@ -29,3 +29,9 @@
 
 * Semantic Evaluation Workshop
 
+### 한국어
+
+#### 파서 
+
+* Kaist SW Parser : http://semanticweb.kaist.ac.kr/home/index.php/KoreanParser
+ * 자바가 죽는거 디버깅해야함.
