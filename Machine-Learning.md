@@ -26,3 +26,7 @@
 ## Bayesian Statistics
 
 [[MAP]]
+
+## Learning
+
+* [[NCE]]
