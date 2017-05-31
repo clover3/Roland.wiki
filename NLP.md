@@ -7,6 +7,7 @@
 * [[Corpus Pattern Analysis]]
 * [[Relation Extraction]]
 * [[Sentence Compression]]
+* [[Dependecny Parsing]]
 
 ## Methods in NLP
 
