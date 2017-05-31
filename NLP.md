@@ -17,6 +17,8 @@
 
 ## Current Interest
 
+* [[Hidden Entity Tracking]]
+
 ## DataSet
 
 * word2vec : Google News를 학습시켜서 만든 unsupervised neural language model 
