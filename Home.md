@@ -9,6 +9,7 @@ Clover3 이 관리하는 위키입니다
 * [[Machine Learning]]
 * [[캄보디아어]]
 * [[Data Mining]]
+* [[Trading]]
 
 # 프로젝트
 
