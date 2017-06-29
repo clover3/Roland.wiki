@@ -6,3 +6,8 @@
 * [Center of Gravity](http://forextradingstrategies4u.com/center-of-gravity-forex-trading-strategy/)
 
 * [Elder Fisher Transformation](https://library.tradingtechnologies.com/trade/chrt-ti-elder-fisher-transformation.html)
+
+
+# Cryptocurrency
+
+
