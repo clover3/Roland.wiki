@@ -2,6 +2,7 @@
 
 ## Problems in NLP
 
+* [[Natural Language Inference]]
 * [[Named Entity Recognition]]
 * [[Semantic Role Labeling]] 
 * [[Corpus Pattern Analysis]]
@@ -15,10 +16,11 @@
 * [[Latent Dirichlet Allocation]]
 * [[Subcategorization Frame]]
 * [[CCTM]]
+* [[Hidden Entity Tracking]]
 
 ## Current Interest
 
-* [[Hidden Entity Tracking]]
+* [[Natural Language Inference]]
 
 ## DataSet
 
