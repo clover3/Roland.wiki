@@ -15,3 +15,7 @@
 # NLI Related
 
 * Sentence Representation by NLI corpus  
+  * Training LM based on SNLI boosts the performance in many NLP tasks
+
+* Annotation Artifacts in Natural Language Inference Data ([Paper](https://arxiv.org/pdf/1803.02324v1.pdf))
+  * 60% of hypothesis in test data are so easy that we can correctly classify them without seeing the premise
