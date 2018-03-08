@@ -8,9 +8,11 @@
 
 # NLI Papers 
 
-* BiLSTM : 2 : 2018 (https://arxiv.org/pdf/1802.05577.pdf)
-* CAFE : 12/ 2017
-* DIIN : 9/ 2017
+
+* ER-LSTM : SNLI:89.3 (No MultiNLI) 02/2018 (https://arxiv.org/pdf/1802.05577.pdf)
+ * Preprocessing : Handle OOV word.
+* CAFE : 12/2017
+* DIIN : 9/2017
 
 # NLI Related
 
